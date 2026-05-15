@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@tailwind utilities;
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+:root {
+  --font-sans: 'Montserrat', sans-serif;
+
+  --color-primary: #006689;
+  --color-primary-container: #4da8d4;
+  --color-on-primary-container: #003a50;
+  
+  --color-secondary: #516071;
+  --color-tertiary: #b7221b;
+  --color-tertiary-container: #ff7362;
+  --color-coral: #F24E3F;
+  --color-navy: #1C2B3A;
+
+  --color-background-primary: #f7f9ff;
+  --color-text-primary: #091d2e;
+
+  --color-background-secondary: #ffffff;
+  --color-text-secondary: #3f484e;
+
+  --color-text-tertiary: #516071;
+
+  --color-border-primary: #6f787f;
+  --color-border-secondary: #bec8cf;
+  --color-border-tertiary: #d9eaff;
+
+  --color-border-info: #006689;
+  --color-background-info: #e3efff;
+  --color-text-info: #006689;
+
+  --color-border-danger: #ba1a1a;
+  --color-background-danger: #ffffff;
+  --color-text-danger: #ba1a1a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background-primary);
+  color: var(--color-text-primary);
+}
